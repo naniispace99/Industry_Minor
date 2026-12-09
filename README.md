@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PayPing
 
 **Stop chasing clients. Start getting paid.**
@@ -51,3 +52,7 @@ PayPing is a lightweight accounts receivable and payment follow-up management Sa
    npm run typecheck
    npm run build
    ```
+=======
+# Industry_Minor
+university project 
+>>>>>>> 4328787696a97ec60287f1858f30958ba9b88320
